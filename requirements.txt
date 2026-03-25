@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+requests
+sqlmodel
+httpx
+dotenv
+aiosqlite
